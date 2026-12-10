@@ -17,7 +17,7 @@ File used: netflix_titles.csv
 ## Files in this Repository
 | File | Description |
 |---|---|
-| netflix_titles.csv | Raw dataset |
+| netflix_titles.zip | Raw dataset |
 | netflix_cleaned.csv | Cleaned dataset |
 | netflix_shows_task_1.ipynb | Cleaning code with outputs |
 | screenshots/ | Before and after screenshots |
@@ -71,7 +71,7 @@ File used: netflix_titles.csv
 - Checking data quality before analysis
 
 ## How to Run
-1. Download `netflix_titles.csv` and place it in the same folder as the notebook
+1. Download `netflix_titles.zip` and place it in the same folder as the notebook
 2. Open the notebook in Google Colab or Jupyter
 3. Run all cells from top to bottom
 4. The cleaned file `netflix_cleaned.csv` will be generated
