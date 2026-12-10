@@ -19,7 +19,7 @@ File used: netflix_titles.csv
 |---|---|
 | netflix_titles.csv | Raw dataset |
 | netflix_cleaned.csv | Cleaned dataset |
-| [notebook name].ipynb | Cleaning code with outputs |
+| netflix_shows_task_1.ipynb | Cleaning code with outputs |
 | screenshots/ | Before and after screenshots |
 
 ## Cleaning Steps
