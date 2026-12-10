@@ -1,2 +1,77 @@
 # netflix_tvshows_and_movies
-Data cleaning and preprocessing on Netflix dataset using Pandas
+# Task 1: Data Cleaning and Preprocessing
+
+## Objective
+Clean and prepare a raw dataset that has missing values, duplicates and inconsistent formats, so that it is ready for analysis.
+
+## Dataset
+Netflix Movies and TV Shows (Kaggle, by Shivam Bansal)
+Link: https://www.kaggle.com/datasets/shivamb/netflix-shows
+File used: netflix_titles.csv
+
+## Tools Used
+- Python 3
+- Pandas
+- Google Colab
+
+## Files in this Repository
+| File | Description |
+|---|---|
+| netflix_titles.csv | Raw dataset |
+| netflix_cleaned.csv | Cleaned dataset |
+| [notebook name].ipynb | Cleaning code with outputs |
+| screenshots/ | Before and after screenshots |
+
+## Cleaning Steps
+1. **Column names:** converted to lowercase and replaced spaces with underscores.
+2. **Duplicates:** checked using `duplicated()` and removed using `drop_duplicates()`.
+3. **Misplaced values:** a few rows had duration stored in the rating column, so they were moved to the duration column.
+4. **Text standardization:** removed extra spaces and fixed case in type, rating and country.
+5. **Missing values:**
+   - director, cast and country filled with "Unknown"
+   - rating filled with "Not Rated"
+   - a few rows with null date_added or duration were dropped
+6. **Date format:** date_added converted to datetime and formatted as dd-mm-yyyy.
+7. **Data types:** release_year converted to int. duration split into duration_value (int) and duration_unit.
+8. **Outliers:** IQR method applied on movie duration. Outliers are flagged in the duration_outlier column and not removed, because they are valid long or short movies.
+
+## Summary of Changes
+| Metric | Before | After |
+|---|---|---|
+| Total rows | [number] | [number] |
+| Duplicate rows | [number] | 0 |
+| Null in director | [number] | 0 |
+| Null in cast | [number] | 0 |
+| Null in country | [number] | 0 |
+| Null in rating | [number] | 0 |
+| Null in date_added | [number] | 0 |
+
+- Rows dropped (null date_added or duration): [number]
+- Movie duration outliers flagged: [number]
+- Date format: "September 25, 2021" changed to 25-09-2021
+
+## Screenshots
+
+### 1. Null values before cleaning
+![Before nulls](screenshots/Screenshot%202026-12-10%20182454.png)
+
+### 2. Quality check after cleaning
+![After cleaning 1](screenshots/Screenshot%202026-12-10%20182649.png)
+![After cleaning 2](screenshots/Screenshot%202026-12-10%20182713.png)
+
+### 3. Cleaned data preview
+![Cleaned data 1](screenshots/Screenshot%202026-12-10%20183039.png)
+![Cleaned data 2](screenshots/Screenshot%202026-12-10%20183055.png)
+
+## Key Learnings
+- Handling missing values using `fillna()` and `dropna()`
+- Removing duplicates and standardizing text values
+- Converting date formats and fixing data types
+- Detecting outliers using the IQR method
+- Checking data quality before analysis
+
+## How to Run
+1. Download `netflix_titles.csv` and place it in the same folder as the notebook
+2. Open the notebook in Google Colab or Jupyter
+3. Run all cells from top to bottom
+4. The cleaned file `netflix_cleaned.csv` will be generated
