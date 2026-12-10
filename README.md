@@ -7,7 +7,7 @@ Clean and prepare a raw dataset that has missing values, duplicates and inconsis
 ## Dataset
 Netflix Movies and TV Shows (Kaggle, by Shivam Bansal)
 Link: https://www.kaggle.com/datasets/shivamb/netflix-shows
-File used: netflix_titles.csv
+File used: netflix_titles.zip
 
 ## Tools Used
 - Python 3
