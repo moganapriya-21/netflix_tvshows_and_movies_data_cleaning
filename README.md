@@ -53,15 +53,20 @@ File used: netflix_titles.csv
 ## Screenshots
 
 ### 1. Null values before cleaning
-![Before nulls](screenshots/Screenshot%202026-12-10%20182454.png)
+<img width="1404" height="491" alt="image" src="https://github.com/user-attachments/assets/37d93aa5-45d5-4d6b-a0f0-b1a5d5477c57" />
 
 ### 2. Quality check after cleaning
-![After cleaning 1](screenshots/Screenshot%202026-12-10%20182649.png)
-![After cleaning 2](screenshots/Screenshot%202026-12-10%20182713.png)
+<img width="1346" height="675" alt="After_cleaning_screenshot_1" src="https://github.com/user-attachments/assets/b623f41d-527d-451b-b165-6100a8a4a357" />
+
+<img width="1346" height="507" alt="After_cleaning_screenshot_2" src="https://github.com/user-attachments/assets/53b6aad4-e898-43d5-8639-4c22f7363c6b" />
+
 
 ### 3. Cleaned data preview
-![Cleaned data 1](screenshots/Screenshot%202026-12-10%20183039.png)
-![Cleaned data 2](screenshots/Screenshot%202026-12-10%20183055.png)
+<img width="1324" height="648" alt="Clean_data_screenshot_1" src="https://github.com/user-attachments/assets/82d8a40e-a6b1-4bbe-ac2e-40355c9689d5" />
+
+<img width="1327" height="644" alt="Clean_data_screenshot_2" src="https://github.com/user-attachments/assets/0f527863-fcf0-4e81-8b92-260e9bda1cac" />
+
+
 
 ## Key Learnings
 - Handling missing values using `fillna()` and `dropna()`
